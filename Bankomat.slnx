@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bankomat/Bankomat.vcxproj" Id="0216b47a-6c5e-4681-b2ec-f5b76ca2c920" />
+</Solution>

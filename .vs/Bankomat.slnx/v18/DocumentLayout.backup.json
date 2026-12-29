@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0421\u002B\u002B Project\\Bankomat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0216B47A-6C5E-4681-B2EC-F5B76CA2C920}|Bankomat\\Bankomat.vcxproj|D:\\\u0421\u002B\u002B Project\\Bankomat\\Bankomat\\Bankomat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0216B47A-6C5E-4681-B2EC-F5B76CA2C920}|Bankomat\\Bankomat.vcxproj|solutionrelative:Bankomat\\Bankomat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bankomat.cpp",
+              "DocumentMoniker": "D:\\\u0421\u002B\u002B Project\\Bankomat\\Bankomat\\Bankomat.cpp",
+              "RelativeDocumentMoniker": "Bankomat\\Bankomat.cpp",
+              "ToolTip": "D:\\\u0421\u002B\u002B Project\\Bankomat\\Bankomat\\Bankomat.cpp*",
+              "RelativeToolTip": "Bankomat\\Bankomat.cpp*",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-21T17:25:13.664Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
